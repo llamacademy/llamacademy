@@ -19,12 +19,8 @@ So far I have:
 ### Support
 If you want to show your support for the cause ❤, you can become a [GitHub Sponsor](https://github.com/sponsors/llamacademy), go to the [LlamAcademy Patreon](https://patreon.com/LlamAcademy), or [Join as a YouTube Member](https://www.youtube.com/channel/UCnWm6pMD38R1E2vCAByGb6w/join) to make a monthly or one-time contribution. By becoming a supporter on either, you get shouted out on every new repository and video during your support timeframe and get access to exclusive polls to help drive the channel direction and get priority support.
 
-If you don't have extra 💸 or don't want to directly contribute in that way, you can use one of the following affiliate links which will have a small portion of any purchase go to support me, at no additional cost to you.
- - There are sometimes [Humble Bundles](https://www.humblebundle.com/software/?partner=llamasoftware) for Unity and GameDev assets and courses.
- - I have some free and some paid assets on the [Unity Asset Store](https://assetstore.unity.com/publishers/22409?aid=1101l9QvC)
- - You can shop current sales on the [Asset Store](https://assetstore.unity.com/?on_sale=true&orderBy=0&rows=96&clickref=1100lwtudvMJ&utm_source=partnerize&utm_medium=affiliate&utm_campaign=unity_affiliate&aid=1101l9QvC)
- - View the weekly [Asset Store Publisher Sale](https://assetstore.unity.com/publisher-sale?aid=1101l9QvC) where in 2023 there is a **FREE ASSET** every week!
+If you don't have extra 💸 or don't want to directly contribute in that way, check out [https://llamacademy.dev/support](LlamAcademy.dev) for all the ways to support, including latest courses, bundles, top asset picks, and more!
 
-If _you_ need support or have questions, you can of course leave a comment on the video, or open a question on GitHub. 
+If you're looking for consulting support on your project, reach out via the consulting form here: https://llamacademy.dev/consulting
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=llamacademy&show_icons=true&theme=dark)
