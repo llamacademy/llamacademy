@@ -22,5 +22,3 @@ If you want to show your support for the cause ❤, you can become a [GitHub Spo
 If you don't have extra 💸 or don't want to directly contribute in that way, check out [https://llamacademy.dev/support](LlamAcademy.dev) for all the ways to support, including latest courses, bundles, top asset picks, and more!
 
 If you're looking for consulting support on your project, reach out via the consulting form here: https://llamacademy.dev/consulting
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=llamacademy&show_icons=true&theme=dark)
