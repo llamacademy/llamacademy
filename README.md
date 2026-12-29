@@ -14,11 +14,14 @@ So far I have:
  - Several Bullet and 🚀 [Bullet VFX](https://www.youtube.com/watch?v=cI3E7_f74MA&list=PLllNmP7eq6TRy4IPYo31iGF1a5plxMJ7u) tutorials
  - A few videos into the 👨‍💻 [Introduction to Unity C#](https://www.youtube.com/watch?v=SXaa61JWLDw&list=PLllNmP7eq6TTjwoyfRYAAFOH1sMHVgI1r) series
  - Some Free and Open [Source Microgame Projects](https//llamacademy.itch.io/)
+     - [LlamaScape](https://llamacademy.itch.io/llamascape) - Not exactly a microgame. Aiming to reproduce boss encounters from OSRS faithfully in Unity, seeing what game design lessons we can take from OSRS. Active development.
+     - [Dino Attack](https://llamacademy.itch.io/dino-attack) - an inverse tower defense game where you play as the spawner of waves against a defending AI opponent.
+     - [Minigolf](https://llamacademy.itch.io/minigolf) - ...minigolf. Designed for mobile.
+     - [Chicken Defense](https://llamacademy.itch.io/chicken-defense) - Defend the chickens with your llamas from sneaky snakes and fiendish foxes.
   - Many other non-episodic content videos 😉
 
 ### Support
-If you want to show your support for the cause ❤, you can become a [GitHub Sponsor](https://github.com/sponsors/llamacademy), go to the [LlamAcademy Patreon](https://patreon.com/LlamAcademy), or [Join as a YouTube Member](https://www.youtube.com/channel/UCnWm6pMD38R1E2vCAByGb6w/join) to make a monthly or one-time contribution. By becoming a supporter on either, you get shouted out on every new repository and video during your support timeframe and get access to exclusive polls to help drive the channel direction and get priority support.
+If you want to show your support for the cause ❤, you can become a [GitHub Sponsor](https://github.com/sponsors/llamacademy), or head over to [LlamAcademy.dev](https://llamacademy.dev) to see all ways to support.
 
-If you don't have extra 💸 or don't want to directly contribute in that way, check out [https://llamacademy.dev/support](LlamAcademy.dev) for all the ways to support, including latest courses, bundles, top asset picks, and more!
-
-If you're looking for consulting support on your project, reach out via the consulting form here: https://llamacademy.dev/consulting
+### Need help?
+If you're looking for help with your project, reach out via the [consulting form here](https://llamacademy.dev/consulting). 
